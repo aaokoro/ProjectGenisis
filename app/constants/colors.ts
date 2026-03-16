@@ -1,0 +1,16 @@
+export const TEAL = '#00E8A8';
+export const TEAL_DIM = '#00B882';
+export const TEAL_GLOW = 'rgba(0,232,168,0.18)';
+export const TEAL_FAINT = 'rgba(0,232,168,0.07)';
+export const BG_DEEP = '#060C09';
+export const BG_MID = '#0A1510';
+export const BG_SURFACE = 'rgba(255,255,255,0.05)';
+export const BORDER_TEAL = 'rgba(0,232,168,0.2)';
+export const BORDER_WHITE = 'rgba(255,255,255,0.1)';
+export const TEXT_PRIMARY = '#FFFFFF';
+export const TEXT_SECONDARY = 'rgba(255,255,255,0.55)';
+export const TEXT_MUTED = 'rgba(255,255,255,0.3)';
+export const WOOD_DARK = '#1A0E06';
+export const WOOD_MID = '#2A1A0E';
+export const AMBER_TEXT = 'rgba(255,220,160,0.95)';
+export const AMBER_SUB = 'rgba(200,160,100,0.6)';
